@@ -1,0 +1,10 @@
+﻿{
+  "providerName": "ollama-local",
+  "requestType": "ollama_chat",
+  "endpoint": "http://127.0.0.1:11434/api/chat",
+  "model": "qwen2.5:7b-instruct",
+  "temperature": 0.2,
+  "max_tokens": 4000,
+  "systemPrompt": "你是一个负责将算法题转换成标准 OJ JSON 结构的助手。输出必须是合法 JSON，不要输出 markdown 代码块。"
+}
+

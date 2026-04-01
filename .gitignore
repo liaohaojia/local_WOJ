@@ -1,0 +1,26 @@
+.git/
+
+# Runtime state
+.app/.oj_server.json
+.app/data/oj_server_stdout.log
+.app/data/oj_server_stderr.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated probe/cache artifacts
+.app/data/book_ingest/
+.app/data/chapter3_probe/
+.app/data/pdf_probe/
+.app/data/toc_probe/
+.app/data/toc_probe2/
+.app/data/raw_imports/
+.app/data/site_cache/
+.app/data/import_packages/
+.app/data/ocr_probe.cs
+.app/data/ocr_probe.exe
+.app/data/page_probe_lc2.html
+.app/data/page_probe_p2415.html
+.app/data/实验书提取.txt
+.app/scripts/_provider_probe_*/

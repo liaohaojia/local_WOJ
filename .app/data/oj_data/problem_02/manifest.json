@@ -1,0 +1,78 @@
+﻿{
+    "id":  2,
+    "slug":  "p02_remove_negatives_seq",
+    "title":  "顺序表删除所有负数",
+    "full_score":  10,
+    "cases":  [
+                  {
+                      "name":  "case01",
+                      "description":  "常规混合",
+                      "points":  1,
+                      "input_file":  "case01.in",
+                      "output_file":  "case01.out"
+                  },
+                  {
+                      "name":  "case02",
+                      "description":  "全为负数",
+                      "points":  1,
+                      "input_file":  "case02.in",
+                      "output_file":  "case02.out"
+                  },
+                  {
+                      "name":  "case03",
+                      "description":  "没有负数",
+                      "points":  1,
+                      "input_file":  "case03.in",
+                      "output_file":  "case03.out"
+                  },
+                  {
+                      "name":  "case04",
+                      "description":  "包含多个零",
+                      "points":  1,
+                      "input_file":  "case04.in",
+                      "output_file":  "case04.out"
+                  },
+                  {
+                      "name":  "case05",
+                      "description":  "空表",
+                      "points":  1,
+                      "input_file":  "case05.in",
+                      "output_file":  "case05.out"
+                  },
+                  {
+                      "name":  "case06",
+                      "description":  "单元素负数",
+                      "points":  1,
+                      "input_file":  "case06.in",
+                      "output_file":  "case06.out"
+                  },
+                  {
+                      "name":  "case07",
+                      "description":  "单元素零",
+                      "points":  1,
+                      "input_file":  "case07.in",
+                      "output_file":  "case07.out"
+                  },
+                  {
+                      "name":  "case08",
+                      "description":  "交替出现",
+                      "points":  1,
+                      "input_file":  "case08.in",
+                      "output_file":  "case08.out"
+                  },
+                  {
+                      "name":  "case09",
+                      "description":  "大幅度波动",
+                      "points":  1,
+                      "input_file":  "case09.in",
+                      "output_file":  "case09.out"
+                  },
+                  {
+                      "name":  "case10",
+                      "description":  "尾部连续负数",
+                      "points":  1,
+                      "input_file":  "case10.in",
+                      "output_file":  "case10.out"
+                  }
+              ]
+}

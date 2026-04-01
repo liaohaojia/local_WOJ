@@ -1,0 +1,13 @@
+﻿{
+  "providerName": "deepseek-web-reasoner",
+  "requestType": "openai_compatible_chat",
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "apiKeyEnv": "DEEPSEEK_API_KEY",
+  "model": "deepseek-reasoner",
+  "temperature": 0.2,
+  "max_tokens": 6000,
+  "systemPrompt": "你是一个负责将算法题转换成标准 OJ JSON 结构的助手。输出必须是合法 JSON，不要输出 markdown 代码块。若信息不确定，请放入 draftWarnings，不要编造。",
+  "headers": {
+    "Content-Type": "application/json"
+  }
+}

@@ -1,0 +1,78 @@
+﻿{
+    "id":  23,
+    "slug":  "p23_repair_prior_dlist",
+    "title":  "修复循环双链表的 prior 指针",
+    "full_score":  10,
+    "cases":  [
+                  {
+                      "name":  "case01",
+                      "description":  "基础循环右移",
+                      "points":  1,
+                      "input_file":  "case01.in",
+                      "output_file":  "case01.out"
+                  },
+                  {
+                      "name":  "case02",
+                      "description":  "长度为 2",
+                      "points":  1,
+                      "input_file":  "case02.in",
+                      "output_file":  "case02.out"
+                  },
+                  {
+                      "name":  "case03",
+                      "description":  "含负数与零",
+                      "points":  1,
+                      "input_file":  "case03.in",
+                      "output_file":  "case03.out"
+                  },
+                  {
+                      "name":  "case04",
+                      "description":  "无序取值",
+                      "points":  1,
+                      "input_file":  "case04.in",
+                      "output_file":  "case04.out"
+                  },
+                  {
+                      "name":  "case05",
+                      "description":  "递减输入",
+                      "points":  1,
+                      "input_file":  "case05.in",
+                      "output_file":  "case05.out"
+                  },
+                  {
+                      "name":  "case06",
+                      "description":  "跨过零点",
+                      "points":  1,
+                      "input_file":  "case06.in",
+                      "output_file":  "case06.out"
+                  },
+                  {
+                      "name":  "case07",
+                      "description":  "偶数长度",
+                      "points":  1,
+                      "input_file":  "case07.in",
+                      "output_file":  "case07.out"
+                  },
+                  {
+                      "name":  "case08",
+                      "description":  "规则等差数列",
+                      "points":  1,
+                      "input_file":  "case08.in",
+                      "output_file":  "case08.out"
+                  },
+                  {
+                      "name":  "case09",
+                      "description":  "短链表验证",
+                      "points":  1,
+                      "input_file":  "case09.in",
+                      "output_file":  "case09.out"
+                  },
+                  {
+                      "name":  "case10",
+                      "description":  "三元素循环",
+                      "points":  1,
+                      "input_file":  "case10.in",
+                      "output_file":  "case10.out"
+                  }
+              ]
+}

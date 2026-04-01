@@ -1,0 +1,293 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>本地 OJ</title>
+  <link rel="stylesheet" href="./styles.css?v=20260330b" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="problem-picker">
+          <button class="problem-picker-trigger" id="problemPickerButton" type="button">
+            <span>题目列表</span>
+            <span class="caret">▼</span>
+          </button>
+          <div class="problem-picker-menu hidden" id="problemPickerMenu"></div>
+        </div>
+        <button class="import-button" id="importFolderButton" type="button">导入题目</button>
+        <button class="nav-button" id="libraryManagerButton" type="button">题库勾选</button>
+        <input class="hidden" id="folderInput" type="file" webkitdirectory directory multiple />
+        <button class="nav-button" id="prevProblemButton" type="button">上一题</button>
+        <button class="nav-button" id="nextProblemButton" type="button">下一题</button>
+      </div>
+      <div class="topbar-right">
+        <label class="toolbar-select">
+          <span class="toolbar-label">语言</span>
+          <select id="languageSelect">
+            <option value="c">C</option>
+            <option value="cpp" selected>C++</option>
+            <option value="java">JAVA</option>
+            <option value="python">PYTHON</option>
+          </select>
+        </label>
+        <label class="toolbar-select desktop-only">
+          <span class="toolbar-label">字体大小</span>
+          <select id="fontSizeSelect">
+            <option value="14">14</option>
+            <option value="16" selected>16</option>
+            <option value="18">18</option>
+            <option value="20">20</option>
+          </select>
+        </label>
+        <div class="save-state" id="saveState">未保存</div>
+      </div>
+    </header>
+
+    <nav class="mobile-tabs">
+      <button class="mobile-tab is-active" data-panel="problem">题面</button>
+      <button class="mobile-tab" data-panel="editor">代码</button>
+      <button class="mobile-tab" data-panel="console">结果</button>
+    </nav>
+
+    <main class="workspace" id="workspace">
+      <section class="panel problem-panel is-active-mobile" id="problemPanel">
+        <div class="problem-scroll">
+          <div class="problem-header">
+            <h1 id="problemTitle">加载中</h1>
+            <div class="problem-meta">
+              <span id="problemScore">10 个测试点</span>
+              <span id="problemTimeLimit">1000ms</span>
+              <span id="problemMemoryLimit">256MB</span>
+            </div>
+            <div class="tag-list" id="problemTags"></div>
+          </div>
+
+          <section class="statement-block">
+            <h2>题目描述</h2>
+            <p id="problemDescription"></p>
+          </section>
+
+                    <section class="statement-block hidden" id="problemImageBlock">
+            <h2>题面图片</h2>
+            <div id="problemImageList" class="problem-image-list"></div>
+          </section>
+
+<section class="statement-block">
+            <h2>输入格式</h2>
+            <p id="problemInputFormat"></p>
+          </section>
+
+          <section class="statement-block">
+            <h2>输出格式</h2>
+            <p id="problemOutputFormat"></p>
+          </section>
+
+          <section class="statement-block hidden" id="problemNotesBlock">
+            <h2>说明</h2>
+            <p id="problemNotes"></p>
+          </section>
+
+          <section class="statement-block">
+            <h2>数据范围与约定</h2>
+            <ul class="info-list" id="problemDataList"></ul>
+          </section>
+
+          <section class="statement-block">
+            <h2>代码限制</h2>
+            <ul class="info-list" id="problemRestrictionList"></ul>
+          </section>
+
+          <section class="statement-block">
+            <h2>输入输出样例</h2>
+            <div id="sampleList" class="sample-list"></div>
+          </section>
+        </div>
+      </section>
+
+      <div class="splitter" id="splitter"></div>
+
+      <section class="panel editor-panel" id="editorPanel">
+        <div class="editor-toolbar">
+          <div class="editor-toolbar-left">
+          </div>
+          <div class="editor-toolbar-right">
+            <div class="toolbar-status" id="autosaveHint">自动保存已开启</div>
+          </div>
+        </div>
+
+        <div class="editor-surface" id="editorSurface">
+          <div class="editor-gutter" id="lineNumbers"></div>
+          <div class="editor-main">
+            <pre class="highlight-layer" id="highlightLayer" aria-hidden="true"></pre>
+            <textarea id="codeEditor" spellcheck="false"></textarea>
+            <div class="completion-box hidden" id="completionBox">
+              <div class="completion-title">补全建议</div>
+              <div class="completion-list" id="completionList"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="console-panel is-collapsed" id="consolePanel">
+          <div class="console-grip-row">
+            <button class="console-grip" id="consoleGrip" type="button" aria-label="展开或收起控制台">
+              <span class="console-grip-bar"></span>
+              <span class="console-grip-label">控制台</span>
+            </button>
+          </div>
+          <div class="console-bar">
+            <div class="console-title">代码执行结果</div>
+            <button class="submit-button" id="submitButton" type="button">
+              <span class="submit-button-text" id="submitButtonText">提交</span>
+              <span class="submit-spinner hidden" id="submitSpinner"></span>
+            </button>
+          </div>
+
+          <div class="console-content" id="consoleContent">
+            <div class="result-card hidden" id="resultCard">
+              <div class="result-header">
+                <div class="result-tabs">
+                  <button class="result-tab is-active" type="button">代码执行结果</button>
+                  <button class="result-close" id="closeConsoleButton" type="button">关闭控制台</button>
+                </div>
+              </div>
+
+              <div class="result-body">
+                <div class="result-summary">
+                  <div><span class="summary-label">最后一次提交时间:</span> <span id="lastSubmitTime">-</span></div>
+                  <div><span class="summary-label">通过测试点:</span> <span id="scoreText">0/10</span></div>
+                </div>
+
+                <div class="result-headline" id="resultHeadline">等待提交</div>
+                <pre class="compiler-output" id="compilerOutput"></pre>
+                <div class="result-stats" id="resultStats">
+                  <div>平均占用内存: <span id="statMemory">-</span></div>
+                  <div>平均CPU时间: <span id="statCpu">-</span></div>
+                  <div>平均墙钟时间: <span id="statWall">-</span></div>
+                </div>
+
+                <table class="judge-table hidden" id="judgeTable">
+                  <thead>
+                    <tr>
+                      <th>测试数据</th>
+                      <th>评判结果</th>
+                    </tr>
+                  </thead>
+                  <tbody id="judgeTableBody"></tbody>
+                </table>
+
+                <section class="history-panel">
+                  <div class="history-title-row">
+                    <h3>提交历史</h3>
+                    <button class="history-clear-button" id="clearHistoryButton" type="button">清空</button>
+                  </div>
+                  <div class="history-list" id="historyList"></div>
+                </section>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-shell hidden" id="importModal">
+    <div class="modal-backdrop" data-close-modal="import"></div>
+    <section class="modal-card modal-card-wide">
+      <header class="modal-header">
+          <div>
+            <h2>导入题目</h2>
+            <p>当前仅支持直接导入标准题库文件夹。</p>
+          </div>
+        <button class="modal-close" id="closeImportModalButton" type="button">关闭</button>
+      </header>
+      <div class="modal-body">
+        <div class="modal-grid">
+          <label class="form-field">
+            <span>新建文件夹名称</span>
+            <input id="importFolderNameInput" type="text" placeholder="例如：第三章 / 链表专项 / 2026春季训练" />
+          </label>
+        </div>
+        <div class="modal-grid">
+          <label class="form-field">
+            <span>导入目标文件夹</span>
+            <select id="importTargetFolderSelect">
+              <option value="">新建文件夹</option>
+            </select>
+          </label>
+          <div class="form-field">
+            <span>导入说明</span>
+            <div class="inline-hint" id="importFolderHint">未选择已有文件夹时，将按上面的名称新建文件夹。</div>
+          </div>
+        </div>
+        <div class="modal-grid modal-grid-actions">
+          <button class="secondary-button" id="pickPackageFolderButton" type="button">导入标准题库文件夹</button>
+        </div>
+        <label class="checkbox-line">
+          <input id="selectAddedProblemsCheckbox" type="checkbox" checked />
+          <span>导入后自动加入当前小题库</span>
+        </label>
+        <div class="modal-footer">
+          <div class="modal-status" id="importStatusText">请选择标准题库文件夹</div>
+          <button class="submit-button" id="submitPackageImportButton" type="button">选择标准题库文件夹</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="modal-shell hidden" id="libraryModal">
+    <div class="modal-backdrop" data-close-modal="library"></div>
+    <section class="modal-card modal-card-wide">
+      <header class="modal-header">
+        <div>
+          <h2>题库勾选</h2>
+          <p>从大题库勾选题目进入当前题目列表，可按文件夹整组选择。</p>
+        </div>
+        <button class="modal-close" id="closeLibraryModalButton" type="button">关闭</button>
+      </header>
+      <div class="modal-body">
+        <div class="library-toolbar">
+          <div class="modal-status" id="libraryStatusText">正在加载题库...</div>
+          <div class="library-toolbar-actions">
+            <input id="newLibraryFolderInput" class="compact-input" type="text" placeholder="新建文件夹名称" />
+            <button class="secondary-button" id="createLibraryFolderButton" type="button">新建文件夹</button>
+            <button class="secondary-button" id="refreshLibraryButton" type="button">刷新</button>
+          </div>
+        </div>
+        <div class="library-tree" id="libraryTree"></div>
+        <div class="modal-footer">
+          <div class="modal-status" id="librarySelectionSummary">未选择题目</div>
+          <button class="submit-button" id="saveLibrarySelectionButton" type="button">应用到当前题库</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="modal-shell hidden" id="problemActionModal">
+    <div class="modal-backdrop" data-close-modal="problem-action"></div>
+    <section class="modal-card">
+      <header class="modal-header">
+        <div>
+          <h2 id="problemActionTitle">题目操作</h2>
+          <p id="problemActionSubtitle">请选择目标文件夹。</p>
+        </div>
+        <button class="modal-close" id="closeProblemActionModalButton" type="button">关闭</button>
+      </header>
+      <div class="modal-body">
+        <label class="form-field">
+          <span>目标文件夹</span>
+          <select id="problemActionTargetFolderSelect"></select>
+        </label>
+        <div class="modal-footer">
+          <div class="modal-status" id="problemActionStatusText">等待操作</div>
+          <button class="submit-button" id="confirmProblemActionButton" type="button">确认</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="./app.js?v=20260401b"></script>
+</body>
+</html>

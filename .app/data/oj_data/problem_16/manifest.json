@@ -1,0 +1,78 @@
+﻿{
+    "id":  16,
+    "slug":  "p16_difference_sorted_list",
+    "title":  "递增单链表集合差集",
+    "full_score":  10,
+    "cases":  [
+                  {
+                      "name":  "case01",
+                      "description":  "教材风格示例",
+                      "points":  1,
+                      "input_file":  "case01.in",
+                      "output_file":  "case01.out"
+                  },
+                  {
+                      "name":  "case02",
+                      "description":  "A 为空",
+                      "points":  1,
+                      "input_file":  "case02.in",
+                      "output_file":  "case02.out"
+                  },
+                  {
+                      "name":  "case03",
+                      "description":  "B 为空",
+                      "points":  1,
+                      "input_file":  "case03.in",
+                      "output_file":  "case03.out"
+                  },
+                  {
+                      "name":  "case04",
+                      "description":  "差集为空",
+                      "points":  1,
+                      "input_file":  "case04.in",
+                      "output_file":  "case04.out"
+                  },
+                  {
+                      "name":  "case05",
+                      "description":  "含负数与零",
+                      "points":  1,
+                      "input_file":  "case05.in",
+                      "output_file":  "case05.out"
+                  },
+                  {
+                      "name":  "case06",
+                      "description":  "单元素保留",
+                      "points":  1,
+                      "input_file":  "case06.in",
+                      "output_file":  "case06.out"
+                  },
+                  {
+                      "name":  "case07",
+                      "description":  "单元素保留 2",
+                      "points":  1,
+                      "input_file":  "case07.in",
+                      "output_file":  "case07.out"
+                  },
+                  {
+                      "name":  "case08",
+                      "description":  "完全不相交",
+                      "points":  1,
+                      "input_file":  "case08.in",
+                      "output_file":  "case08.out"
+                  },
+                  {
+                      "name":  "case09",
+                      "description":  "全部删除",
+                      "points":  1,
+                      "input_file":  "case09.in",
+                      "output_file":  "case09.out"
+                  },
+                  {
+                      "name":  "case10",
+                      "description":  "保留首尾和中间",
+                      "points":  1,
+                      "input_file":  "case10.in",
+                      "output_file":  "case10.out"
+                  }
+              ]
+}

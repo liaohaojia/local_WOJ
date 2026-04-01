@@ -1,0 +1,1796 @@
+﻿[
+    {
+        "id":  1,
+        "slug":  "p01_insert_sorted_seq",
+        "title":  "递增顺序表插入",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "插入到中间",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "插入到开头",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "插入到末尾",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "插入等值元素",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "空顺序表",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "包含负数",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素前插",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "单元素后插",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "跨过零点插入",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "插入重复最小段",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  2,
+        "slug":  "p02_remove_negatives_seq",
+        "title":  "顺序表删除所有负数",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "常规混合",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "全为负数",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "没有负数",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "包含多个零",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "空表",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "单元素负数",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素零",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "交替出现",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "大幅度波动",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "尾部连续负数",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  3,
+        "slug":  "p03_negatives_first_seq",
+        "title":  "顺序表负数前移",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "常规稳定重排",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "全为负数",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "没有负数",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "零与负数混合",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "空表",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "单元素正数",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素负数",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "多段稳定重排",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "负正交替",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "跨零稳定重排",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  4,
+        "slug":  "p04_union_seq",
+        "title":  "顺序表集合并集",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "A 为空",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "B 为空",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "两个集合完全相同",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "完全不相交",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "包含负数和零",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "A 是 B 的子集",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "B 含部分重复元素",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "数值跨度较大",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "双空集",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  5,
+        "slug":  "p05_union_sorted_seq",
+        "title":  "递增顺序表集合并集",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材风格示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "A 为空",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "B 为空",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "完全相同",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "含负数与零",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "单元素且不重合",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素逆位",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "穿插合并",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "双空表",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "交错且有公共元素",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  6,
+        "slug":  "p06_difference_seq",
+        "title":  "顺序表集合差集",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "A 为空",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "B 为空",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "差集为空",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "删除中间元素",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "含负数和零",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素被删除",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "仅剩尾元素",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "仅保留中间元素",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "双空集",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  7,
+        "slug":  "p07_difference_sorted_seq",
+        "title":  "递增顺序表集合差集",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材风格示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "A 为空",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "B 为空",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "差集为空",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "含负数与零",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "单元素保留",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素保留 2",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "完全不相交",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "全部删除",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "保留首尾和中间",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  8,
+        "slug":  "p08_intersection_seq",
+        "title":  "顺序表集合交集",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "A 为空",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "B 为空",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "完全相同",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "保持 A 中顺序",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "仅一个公共元素",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素相交",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "前缀相交",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "顺序不变",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "双空集",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  9,
+        "slug":  "p09_intersection_sorted_seq",
+        "title":  "递增顺序表集合交集",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材风格示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "A 为空",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "B 为空",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "完全相同",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "含负数与零",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "没有交集",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素相交",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "完全不相交",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "全部相交",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "中间相交",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  10,
+        "slug":  "p10_merge_desc_seq",
+        "title":  "两个递增顺序表合并为递减顺序表",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "基础归并",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "跨表有重复值",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "含负数与零",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "两个单元素",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "单元素逆位",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "两段完全分离",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "两个相等单元素",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "重复负数",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "穿插归并",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "双零元素",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  11,
+        "slug":  "p11_remove_value_list",
+        "title":  "单链表删除指定值结点",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "删除多个中间值",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "全部删除",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "删除不存在的值",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "空链表",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "删除零",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "单元素删除",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素保留",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "多处删除",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "删除负数",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "保留孤立值",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  12,
+        "slug":  "p12_negatives_first_list",
+        "title":  "单链表负数前移",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "常规稳定重排",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "全为负数",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "没有负数",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "零与负数混合",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "空表",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "单元素正数",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素负数",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "多段稳定重排",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "负正交替",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "跨零稳定重排",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  13,
+        "slug":  "p13_union_list",
+        "title":  "单链表集合并集",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "A 为空",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "B 为空",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "两个集合完全相同",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "完全不相交",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "包含负数和零",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "A 是 B 的子集",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "B 含部分重复元素",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "数值跨度较大",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "双空集",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  14,
+        "slug":  "p14_union_sorted_list",
+        "title":  "递增单链表集合并集",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材风格示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "A 为空",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "B 为空",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "完全相同",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "含负数与零",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "单元素且不重合",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素逆位",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "穿插合并",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "双空表",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "交错且有公共元素",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  15,
+        "slug":  "p15_difference_list",
+        "title":  "单链表集合差集",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "A 为空",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "B 为空",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "差集为空",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "删除中间元素",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "含负数和零",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素被删除",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "仅剩尾元素",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "仅保留中间元素",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "双空集",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  16,
+        "slug":  "p16_difference_sorted_list",
+        "title":  "递增单链表集合差集",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材风格示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "A 为空",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "B 为空",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "差集为空",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "含负数与零",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "单元素保留",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素保留 2",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "完全不相交",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "全部删除",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "保留首尾和中间",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  17,
+        "slug":  "p17_intersection_list",
+        "title":  "单链表集合交集",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "A 为空",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "B 为空",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "完全相同",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "保持 A 中顺序",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "仅一个公共元素",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素相交",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "前缀相交",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "顺序不变",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "双空集",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  18,
+        "slug":  "p18_intersection_sorted_list",
+        "title":  "递增单链表集合交集",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材风格示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "A 为空",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "B 为空",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "完全相同",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "含负数与零",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "没有交集",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素相交",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "完全不相交",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "全部相交",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "中间相交",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  19,
+        "slug":  "p19_merge_desc_list",
+        "title":  "两个递增单链表合并为递减单链表",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "基础归并",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "跨表有重复值",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "含负数与零",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "两个单元素",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "单元素逆位",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "两段完全分离",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "两个相等单元素",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "重复负数",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "穿插归并",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "双零元素",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  20,
+        "slug":  "p20_dedup_dlist",
+        "title":  "递增双链表删除重复值",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材风格示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "全部相同",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "本身无重复",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "空双链表",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "每个值重复两次",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "含负数与多重重复",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "单元素",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "中后段重复",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "尾部大量重复",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "双元素相同",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  21,
+        "slug":  "p21_kth_dlist",
+        "title":  "两个递增双链表中第 k 小的元素",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "教材示例",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "取最小值",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "取最大值",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "含负数与零",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "双单元素取大者",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "双单元素取小者",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "取最后一个元素",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "边界附近的第 k 小",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "两段不相交",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "前缀由 B 提供",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  22,
+        "slug":  "p22_delete_circular_slist",
+        "title":  "循环单链表删除指定结点",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "删除中间结点",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "删除首元结点",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "删除尾结点",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "长度为 2 删除首元",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "长度为 2 删除尾元",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "删除零值结点",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "删除尾部",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "删除次首结点",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "再次验证删除头后继",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "全负数链表",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    },
+    {
+        "id":  23,
+        "slug":  "p23_repair_prior_dlist",
+        "title":  "修复循环双链表的 prior 指针",
+        "full_score":  10,
+        "cases":  [
+                      {
+                          "name":  "case01",
+                          "description":  "基础循环右移",
+                          "points":  1,
+                          "input_file":  "case01.in",
+                          "output_file":  "case01.out"
+                      },
+                      {
+                          "name":  "case02",
+                          "description":  "长度为 2",
+                          "points":  1,
+                          "input_file":  "case02.in",
+                          "output_file":  "case02.out"
+                      },
+                      {
+                          "name":  "case03",
+                          "description":  "含负数与零",
+                          "points":  1,
+                          "input_file":  "case03.in",
+                          "output_file":  "case03.out"
+                      },
+                      {
+                          "name":  "case04",
+                          "description":  "无序取值",
+                          "points":  1,
+                          "input_file":  "case04.in",
+                          "output_file":  "case04.out"
+                      },
+                      {
+                          "name":  "case05",
+                          "description":  "递减输入",
+                          "points":  1,
+                          "input_file":  "case05.in",
+                          "output_file":  "case05.out"
+                      },
+                      {
+                          "name":  "case06",
+                          "description":  "跨过零点",
+                          "points":  1,
+                          "input_file":  "case06.in",
+                          "output_file":  "case06.out"
+                      },
+                      {
+                          "name":  "case07",
+                          "description":  "偶数长度",
+                          "points":  1,
+                          "input_file":  "case07.in",
+                          "output_file":  "case07.out"
+                      },
+                      {
+                          "name":  "case08",
+                          "description":  "规则等差数列",
+                          "points":  1,
+                          "input_file":  "case08.in",
+                          "output_file":  "case08.out"
+                      },
+                      {
+                          "name":  "case09",
+                          "description":  "短链表验证",
+                          "points":  1,
+                          "input_file":  "case09.in",
+                          "output_file":  "case09.out"
+                      },
+                      {
+                          "name":  "case10",
+                          "description":  "三元素循环",
+                          "points":  1,
+                          "input_file":  "case10.in",
+                          "output_file":  "case10.out"
+                      }
+                  ]
+    }
+]

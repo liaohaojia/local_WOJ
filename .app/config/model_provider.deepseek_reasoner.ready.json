@@ -1,0 +1,14 @@
+﻿{
+  "providerName": "deepseek-web-api-reasoner-ready",
+  "requestType": "openai_compatible_chat",
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "apiKeyEnv": "DEEPSEEK_API_KEY",
+  "model": "deepseek-reasoner",
+  "temperature": 0.2,
+  "max_tokens": 7000,
+  "systemPromptFile": ".\\prompts\\deepseek_oj_system_prompt.txt",
+  "headers": {
+    "Content-Type": "application/json"
+  }
+}
+
